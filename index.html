@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sid Sriram | Music Archive</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="logo">♫ SID<span>SPACE</span></div>
+    <div class="top-label">MUSIC ARTIST ARCHIVE</div>
+</header>
+
+<main>
+
+    <!-- PAGE 1 : HOME -->
+    <section class="page active" id="home">
+        <div class="hero">
+            <div class="hero-content">
+                <p class="tag">FEATURED ARTIST</p>
+                <h1>SID<br>SRIRAM</h1>
+                <p class="hero-text">
+                    The voice behind your favourite melodies.
+                    Explore songs, albums and the musical journey
+                    of Sid Sriram.
+                </p>
+                <button class="primary-btn" onclick="goToPage(1)">
+                    ▶ Explore Songs
+                </button>
+                <button class="outline-btn" onclick="goToPage(3)">
+                    Artist Biography
+                </button>
+            </div>
+            <div class="hero-circle">
+                <div class="music-symbol">♫</div>
+            </div>
+        </div>
+        <div class="home-bottom">
+            <span>16 SELECTED TRACKS</span>
+            <span>2 INDEPENDENT ALBUMS</span>
+            <span>ONE MUSICAL JOURNEY</span>
+        </div>
+    </section>
+
+    <!-- PAGE 2 : SONGS -->
+    <section class="page" id="songs">
+        <div class="section-heading">
+            <p class="tag">DISCOVER THE MUSIC</p>
+            <h2>Popular Songs</h2>
+            <p>Explore selected songs performed by Sid Sriram.</p>
+        </div>
+
+        <input type="search" id="searchBox"
+            placeholder="Search songs or movies...">
+
+        <div class="song-grid" id="songGrid"></div>
+    </section>
+
+    <!-- PAGE 3 : ALBUMS -->
+    <section class="page" id="albums">
+        <div class="section-heading">
+            <p class="tag">MUSIC COLLECTION</p>
+            <h2>Albums & Discography</h2>
+            <p>Explore independent music releases.</p>
+        </div>
+
+        <div class="album-grid">
+            <div class="album-card album-one">
+                <div class="album-art">E</div>
+                <h3>Entropy</h3>
+                <p>Sid Sriram • 2019</p>
+                <span>Independent Album</span>
+            </div>
+
+            <div class="album-card album-two">
+                <div class="album-art">S</div>
+                <h3>Sidharth</h3>
+                <p>Sid Sriram • 2023</p>
+                <span>Independent Album</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 4 : ABOUT -->
+    <section class="page" id="about">
+        <div class="section-heading">
+            <p class="tag">THE ARTIST</p>
+            <h2>About Sid Sriram</h2>
+        </div>
+
+        <div class="about-card">
+            <h3>Sid Sriram</h3>
+            <p>
+                Sid Sriram, born Sidharth Sriram, is an Indian-American
+                singer, songwriter and music producer. He was born in
+                Chennai, Tamil Nadu, and grew up in California.
+            </p>
+            <p>
+                He received Carnatic music training from an early age
+                and studied music production and engineering at
+                Berklee College of Music.
+            </p>
+            <p>
+                His musical style combines Carnatic music influences
+                with R&B, soul and contemporary music. He became
+                widely recognised through the song "Adiye" from
+                the Tamil film Kadal (2013).
+            </p>
+
+            <div class="artist-details">
+                <div><strong>1990</strong><span>Born</span></div>
+                <div><strong>2013</strong><span>Film Music Recognition</span></div>
+                <div><strong>Singer</strong><span>Profession</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 5 : FEEDBACK -->
+    <section class="page" id="feedback">
+        <div class="section-heading">
+            <p class="tag">FAN COMMUNITY</p>
+            <h2>Share Your Feedback</h2>
+            <p>Tell us what you think about this music archive.</p>
+        </div>
+
+        <form id="feedbackForm" class="feedback-card">
+            <label>Your Name</label>
+            <input type="text" id="fanName" placeholder="Enter your name" required>
+
+            <label>Favourite Song</label>
+            <input type="text" id="favouriteSong"
+                placeholder="Enter your favourite song" required>
+
+            <label>Your Rating</label>
+            <select id="rating" required>
+                <option value="">Choose rating</option>
+                <option>Excellent</option>
+                <option>Very Good</option>
+                <option>Good</option>
+            </select>
+
+            <label>Your Message</label>
+            <textarea id="comments" rows="4"
+                placeholder="Write your feedback..." required></textarea>
+
+            <button type="submit" class="primary-btn">
+                Submit Feedback
+            </button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+</main>
+
+<!-- PAGE NAVIGATION -->
+<footer class="page-navigation">
+    <button id="prevBtn" onclick="changePage(-1)">← Previous</button>
+    <span id="pageNumber">01 / 05</span>
+    <button id="nextBtn" onclick="changePage(1)">Next →</button>
+</footer>
+
+</body>
+</html>
